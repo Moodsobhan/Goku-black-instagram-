@@ -1,29 +1,29 @@
 <div align="center">
 
 <!-- ╔══════════════════════════════════════════════════════╗ -->
-<!--           ANIME HEADER — famous anime girls              -->
+<!--           GOKU BLACK HEADER — THE DIVINE PINK            -->
 <!-- ╚══════════════════════════════════════════════════════╝ -->
 
-<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="140" alt="Anime Girl 1"/>
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="200" alt="Zero Two — Darling in the FranXX"/>
-<img src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" width="200" alt="Anime Girl 3"/>
-<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="140" alt="Anime Coder Girl"/>
+<img src="https://i.giphy.com/mG1uA7JnuAZMeyfLpM.gif" width="140" alt="Goku Black Rose 1"/>
+<img src="https://i.giphy.com/SIuI68Km9OOk3XW5U8.gif" width="200" alt="Goku Black Rose 2"/>
+<img src="https://i.giphy.com/8YvK_S6_L5W9.gif" width="200" alt="Goku Black Rose 3"/>
+<img src="https://i.giphy.com/HeDLTI57PpCME.gif" width="140" alt="Goku Black"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:db2777&height=200&section=header&text=GoatBot-IG&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Professional%20Instagram%20Bot%20%7C%20MQTT%20Powered&descAlignY=60&descSize=18" width="100%"/>
-
-<br/>
-
-[![Node.js](https://img.shields.io/badge/Node.js-20.x-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
-[![Instagram](https://img.shields.io/badge/Instagram-DM%20Bot-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com)
-[![MQTT](https://img.shields.io/badge/MQTT-Real%20Time-660066?style=for-the-badge&logo=mqtt&logoColor=white)](https://mqtt.org)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-1.0.0-ff69b4?style=for-the-badge)]()
-[![Commands](https://img.shields.io/badge/Commands-21+-9b59b6?style=for-the-badge)]()
-[![Dashboard](https://img.shields.io/badge/Dashboard-Live%20Web%20UI-00b4d8?style=for-the-badge)]()
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FF66CC&height=200&section=header&text=GokuBlack-IG&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Professional%20Instagram%20Bot%20%7C%20Divine%20Power&descAlignY=60&descSize=18" width="100%"/>
 
 <br/>
 
->  *A powerful Instagram Direct Message bot with a live web dashboard — built for speed, style, and extensibility.*
+[![Node.js](https://img.shields.io/badge/Node.js-20.x-FF66CC?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
+[![Instagram](https://img.shields.io/badge/Instagram-DM%20Bot-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com)
+[![MQTT](https://img.shields.io/badge/MQTT-Real%20Time-FF66CC?style=for-the-badge&logo=mqtt&logoColor=white)](https://mqtt.org)
+[![License](https://img.shields.io/badge/License-MIT-black?style=for-the-badge)](LICENSE)
+[![Version](https://img.shields.io/badge/Version-1.0.0-FF66CC?style=for-the-badge)]()
+[![Commands](https://img.shields.io/badge/Commands-21+-000000?style=for-the-badge)]()
+[![Dashboard](https://img.shields.io/badge/Dashboard-Live%20Web%20UI-FF66CC?style=for-the-badge)]()
+
+<br/>
+
+>  *A powerful Instagram Direct Message bot with a live web dashboard — infused with divine Rosé power.*
 
 </div>
 
@@ -31,7 +31,7 @@
 
 ##  Table of Contents
 
-- [✨ Features](#-features)
+- [🌹 Features](#-features)
 - [📸 Screenshots](#-screenshots)
 - [📦 Requirements](#-requirements)
 - [🚀 Installation](#-installation)
@@ -47,11 +47,11 @@
 - [🔐 Roles & Permissions](#-roles--permissions)
 - [🌐 Deploying (Replit)](#-deploying-replit)
 - [❓ FAQ & Troubleshooting](#-faq--troubleshooting)
-- [💖 Credits](#-credits)
+- [🖤 Credits](#-credits)
 
 ---
 
-## ✨ Features
+## 🌹 Features
 
 <div align="center">
 
@@ -72,7 +72,7 @@
 | 📜 **Robust Logging** | Winston-powered daily rotation and webhook support |
 | 🕵️ **Anti-Ban** | Human-like delays and typing indicators |
 | 🤖 **AI Fallback** | Automatically routes unknown commands to AI |
-| 🐐 **GoatV2 Core** | Fully ported core system and lifecycle support |
+| ⚔️ **Divine Core** | Fully ported core system and lifecycle support |
 | 💳 **Advanced Bank** | Complete banking system with ATM cards |
 | 📈 **Rank System** | Experience and level system with rank cards |
 
@@ -241,7 +241,7 @@ Edit **`config/default.json`**:
 {
   "prefix": "!",                    // Command prefix — can be !, /, ., etc.
   "noPrefix": true,                 // Allow no-prefix commands (ping, hi, etc.)
-  "nickNameBot": "GoatBot-IG",      // Bot display name
+  "nickNameBot": "GokuBlack-IG",      // Bot display name
 
   "adminBot": ["YOUR_UID_HERE"],    // Bot admin UIDs — gets admin role automatically
   "premiumUsers": [],               // Premium user UIDs — gets premium role
@@ -377,7 +377,7 @@ Events are automatic handlers — no command needed. They fire on their own.
 
 ## 🗄️ Database
 
-GoatBot-IG uses a **JSON file database** — zero setup, instant start.
+GokuBlack-IG uses a **JSON file database** — zero setup, instant start.
 
 ### 📂 Location
 ```
@@ -472,7 +472,7 @@ Change the interval in `config/default.json`:
 
 ## 📊 Dashboard
 
-GoatBot-IG includes a **live web dashboard** accessible from any browser.
+GokuBlack-IG includes a **live web dashboard** accessible from any browser.
 
 ### 🌐 Access
 ```
@@ -657,7 +657,7 @@ Auto-loaded on next restart.
 
 ## 🔐 Roles & Permissions
 
-GoatBot-IG uses a **5-tier role system**:
+GokuBlack-IG uses a **5-tier role system**:
 
 | Role | Level | Who Has It | Can Do |
 |------|-------|-----------|--------|
@@ -788,7 +788,7 @@ Currently one account per process. To run multiple bots, clone the repo into a s
 
 ---
 
-## 💖 Credits
+## 🖤 Credits
 
 <div align="center">
 
@@ -800,7 +800,7 @@ Currently one account per process. To run multiple bots, clone the repo into a s
 | **Logger** | [Winston](https://github.com/winstonjs/winston) |
 | **HTTP Client** | [Axios](https://axios-http.com) |
 | **Scheduler** | [node-cron](https://www.npmjs.com/package/node-cron) |
-| **Anime Banner GIF** | [Tamamo no Mae fan art — public use] |
+| **Rosé Banner GIFs** | [Goku Black — Toei Animation] |
 
 </div>
 
@@ -808,9 +808,9 @@ Currently one account per process. To run multiple bots, clone the repo into a s
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:db2777,100:7c3aed&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF66CC,100:000000&height=120&section=footer" width="100%"/>
 
-**Made with 💜 by [Gtajisan](https://github.com/Gtajisan)**
+**Made with 🖤 by [Gtajisan](https://github.com/Gtajisan)**
 
 *If you found this useful, please ⭐ star the repo!*
 
