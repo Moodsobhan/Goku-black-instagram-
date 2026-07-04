@@ -1,24 +1,40 @@
 const axios = require('axios');
 
 module.exports = {
-  config: { name: 'ai', aliases: ['gpt', 'ask', 'chatgpt'], description: 'Ask AI anything', usage: 'ai <question>', cooldown: 10, role: 0, category: 'ai' },
-  async run({ api, event, args, logger }) {
+  config: {
+    name: 'ai',
+    aliases: ['gpt', 'ask', 'chatgpt'],
+    description: 'Ask AI anything (Free)',
+    usage: 'ai <question>',
+    cooldown: 5,
+    role: 0,
+    category: 'ai'
+  },
+  onStart: async function({ api, event, args, logger, message }) {
     try {
-      if (args.length === 0) return api.sendMessage('❌ Usage: ai <question>\nExample: ai What is JavaScript?', event.threadId);
-      const question = args.join(' ');
-      if (!process.env.OPENAI_API_KEY) {
-        return api.sendMessage('❌ AI feature requires an OpenAI API key. Contact the bot admin.', event.threadId);
-      }
-      const res = await axios.post('https://api.openai.com/v1/chat/completions', {
-        model: 'gpt-3.5-turbo',
-        messages: [{ role: 'system', content: 'You are a helpful assistant. Keep responses concise.' }, { role: 'user', content: question }],
-        max_tokens: 500, temperature: 0.7
-      }, { headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.OPENAI_API_KEY}` }, timeout: 30000 });
-      return api.sendMessage(`🤖 AI Response:\n\n${res.data.choices[0].message.content}`, event.threadId);
+      const prompt = args.join(' ');
+      if (!prompt) return message.reply('❌ Usage: ai <question>\nExample: ai What is JavaScript?');
+
+      message.reaction('⏳');
+
+      const res = await axios.get(`https://metakexbyneokex.vercel.app/chat`, {
+        params: {
+          message: prompt,
+          new_conversation: 'true'
+        },
+        timeout: 30000
+      });
+
+      const { success, message: replyText } = res.data;
+
+      if (!success) throw new Error('API returned unsuccessful response');
+
+      message.reaction('✅');
+      return message.reply(`🤖 AI Response:\n\n${replyText}`);
     } catch (e) {
       logger.error('Error in ai', { error: e.message });
-      if (e.response?.status === 429) return api.sendMessage('❌ Rate limit exceeded. Try again later.', event.threadId);
-      return api.sendMessage(`❌ AI error: ${e.message}`, event.threadId);
+      message.reaction('❌');
+      return message.reply(`❌ AI error: ${e.message}`);
     }
   }
 };
