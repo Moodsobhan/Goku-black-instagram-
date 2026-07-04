@@ -64,7 +64,36 @@ class InstagramBot {
         res.writeHead(404); return res.end('Not Found');
       }
 
+      // ── API POST Body Parser ───────────────────────────────────────
+      let body = '';
+      if (req.method === 'POST') {
+        body = await new Promise((resolve) => {
+          let chunks = '';
+          req.on('data', chunk => chunks += chunk);
+          req.on('end', () => resolve(chunks));
+        });
+      }
+
       const route = url.slice(4); // strip /api
+
+      // POST /api/send
+      // Body: { "threadID": "...", "message": "..." }
+      if (route === '/send' && req.method === 'POST') {
+        try {
+          const data = JSON.parse(body);
+          const { threadID, message } = data;
+          if (!threadID || !message) {
+            res.writeHead(400, { 'Content-Type': 'application/json' });
+            return res.end(JSON.stringify({ error: 'Missing threadID or message' }));
+          }
+          const result = await this.api.sendMessage(message, threadID);
+          res.writeHead(200, { 'Content-Type': 'application/json' });
+          return res.end(JSON.stringify({ success: true, result }));
+        } catch (e) {
+          res.writeHead(500, { 'Content-Type': 'application/json' });
+          return res.end(JSON.stringify({ error: e.message }));
+        }
+      }
 
       // GET /api/status
       if (route === '/status') {
